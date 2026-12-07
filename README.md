@@ -155,7 +155,7 @@ sns.kdeplot(data=tips,x='total_bill',hue='time',multiple='fill',linewidth=3,pale
 <img width="725" height="598" alt="image" src="https://github.com/user-attachments/assets/c1d7fd6d-81f2-4d85-81c7-56208c61f539" />
 
 ## Summary :
-In this experiment, Data Visualization is performed using the Seaborn library in Python. The built-in Tips dataset is used to analyze the relationship between total bills, tips, days, gender and smoking status. Different visualization techniques are applied to understand data patterns, compare categories and study data distribution. Seaborn provides attractive and informative statistical graphs with simple functions.
+In this experiment, data visualization was successfully performed using the Seaborn library in Python. The built-in Tips dataset was used to analyze relationships and patterns among total bills, tip amounts, days, gender, meal time, and smoking status. Various visualization techniques, including line plots, bar plots, scatter plots, histograms, box plots, violin plots, and KDE plots, were implemented to compare categorical data, identify relationships, and understand data distributions. Seaborn provided effective and informative graphical representations of the dataset.
 
 Important functions used:
 
@@ -170,6 +170,4 @@ Important functions used:
 9.sns.set() – Sets the overall appearance and style of the graphs.
 
 # Result:
- The three datasets were successfully processed using Binary, One-Hot and Ordinal Encoding techniques, along with Square Root, Log and Reflection-based transformations.
-
-The original and transformed distributions were compared using histograms and skewness analysis to evaluate the effectiveness of the selected methods.
+Data visualization was successfully performed using the Seaborn and Matplotlib libraries. Different types of plots were generated to analyze relationships, compare categories, understand data distributions, and identify patterns and outliers in the Tips dataset. Thus, the experiment was completed successfully.
